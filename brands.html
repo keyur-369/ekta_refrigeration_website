@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brands | Ekta Refrigeration Electricals</title>
+  <meta name="description"
+    content="Ekta Refrigeration Electricals is a trusted refrigerator and home appliance store in Navsari, Gujarat. Explore refrigerators, air conditioners, washing machines, electrical products, and more from leading brands with expert guidance and excellent customer service." />
+  <meta name="keywords"
+    content="Ekta Refrigeration Electricals, Refrigerator Shop Navsari, Electronics Store Gujarat, Home Appliances Navsari, Electrical Shop Navsari, Refrigerator Dealer, AC Dealer, Washing Machine Store" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide-static/0.378.0/font/lucide.min.css"
+    onerror="this.remove()">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="loader">
+    <div class="lg">E</div>
+  </div>
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="logo-mark">
+      <div class="logo-badge">E</div>
+      <span>Ekta <span style="font-weight:400; opacity:.7;">Refrigeration</span></span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="brands.html">Brands</a>
+      <a href="why.html">Why Us</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle theme"><i data-lucide="moon"
+          style="width:18px;height:18px;"></i></button>
+      <a href="tel:+919898264851" class="btn-primary" style="text-decoration:none; display:none;" id="navCall">Call
+        Now</a>
+      <button class="icon-btn hamburger" id="hamburger"><i data-lucide="menu"
+          style="width:18px;height:18px;"></i></button>
+    </div>
+  </nav>
+
+  <!-- BRANDS -->
+  <section id="brands">
+    <div class="section-head">
+      <div class="section-eyebrow">Our Partners</div>
+      <h2 class="section-title">Premium brands we proudly stock</h2>
+    </div>
+    <div class="brand-track-wrap">
+      <div class="brand-track" id="brandTrack"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="logo-mark" style="color:#fff; margin-bottom:14px;">
+          <div class="logo-badge">E</div>
+          <span>Ekta Refrigeration Electricals</span>
+        </div>
+        <p style="font-size:13.5px; line-height:1.7; color:rgba(255,255,255,0.55); max-width:320px;">Your trusted
+          refrigerator, home appliance, and electrical solutions store in Navsari, Gujarat — genuine brands, honest
+          advice.</p>
+        <div class="footer-social">
+          <a href="#" class="icon-btn"><i data-lucide="facebook" style="width:16px;height:16px;"></i></a>
+          <a href="#" class="icon-btn"><i data-lucide="instagram" style="width:16px;height:16px;"></i></a>
+          <a href="https://wa.me/919898264851" class="icon-btn"><i data-lucide="message-circle"
+              style="width:16px;height:16px;"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Products</h5>
+        <ul>
+          <li><a href="products.html">Refrigerators</a></li>
+          <li><a href="products.html">Air Conditioners</a></li>
+          <li><a href="products.html">Washing Machines</a></li>
+          <li><a href="products.html">Electrical Accessories</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+919898264851">+91 98982 64851</a></li>
+          <li><a href="contact.html">Jamalpore, Navsari</a></li>
+          <li><a href="contact.html">Open Daily · till 7:30 PM</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Ekta Refrigeration Electricals. All rights reserved.</span>
+      <span><a href="#" style="color:rgba(255,255,255,0.5); text-decoration:none;">Privacy Policy</a></span>
+    </div>
+  </footer>
+
+  <div class="fab-stack">
+    <div class="scroll-top" id="scrollTop"><i data-lucide="arrow-up" style="width:18px;height:18px;"></i></div>
+    <a href="tel:+919898264851" class="fab call" title="Call Now"><i data-lucide="phone"
+        style="width:22px;height:22px;"></i></a>
+    <a href="https://wa.me/919898264851" target="_blank" class="fab wa" title="WhatsApp Us"><i
+        data-lucide="message-circle" style="width:24px;height:24px;"></i></a>
+  </div>
+
+  <div id="lightbox">
+    <div class="lb-box"><span class="lb-close" id="lbClose">&times;</span><i data-lucide="image"
+        style="width:42px;height:42px;"></i></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
